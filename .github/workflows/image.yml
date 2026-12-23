@@ -41,7 +41,7 @@
               tag-latest: 'auto'
               tag-suffix: '-gpu-hipblas'
               base-image: "rocm/dev-ubuntu-24.04:7.2.1"
-              runs-on: 'ubuntu-latest'
+              runs-on: [self-hosted, linux, x64]
               makeflags: "--jobs=3 --output-sync=target"
               ubuntu-version: '2404'
               ubuntu-codename: 'noble'
@@ -78,7 +78,7 @@
               tag-latest: 'auto'
               tag-suffix: ''
               base-image: "ubuntu:24.04"
-              runs-on: 'ubuntu-latest'
+              runs-on: [self-hosted, linux, x64]
               makeflags: "--jobs=4 --output-sync=target"
               skip-drivers: 'false'
               ubuntu-version: '2404'
@@ -100,7 +100,7 @@
               platforms: 'linux/amd64'
               tag-latest: 'auto'
               tag-suffix: '-gpu-nvidia-cuda-12'
-              runs-on: 'ubuntu-latest'
+              runs-on: [self-hosted, linux, x64]
               base-image: "ubuntu:24.04"
               skip-drivers: 'false'
               makeflags: "--jobs=4 --output-sync=target"
@@ -112,7 +112,7 @@
               platforms: 'linux/amd64'
               tag-latest: 'auto'
               tag-suffix: '-gpu-nvidia-cuda-13'
-              runs-on: 'ubuntu-latest'
+              runs-on: [self-hosted, linux, x64]
               base-image: "ubuntu:22.04"
               skip-drivers: 'false'
               makeflags: "--jobs=4 --output-sync=target"
@@ -123,7 +123,7 @@
               platform-tag: 'amd64'
               tag-latest: 'auto'
               tag-suffix: '-gpu-vulkan'
-              runs-on: 'ubuntu-latest'
+              runs-on: [self-hosted, linux, x64]
               base-image: "ubuntu:24.04"
               skip-drivers: 'false'
               makeflags: "--jobs=4 --output-sync=target"
@@ -145,7 +145,7 @@
               tag-latest: 'auto'
               base-image: "intel/oneapi-basekit:2025.3.2-0-devel-ubuntu24.04"
               tag-suffix: '-gpu-intel'
-              runs-on: 'ubuntu-latest'
+              runs-on: [self-hosted, linux, x64]
               makeflags: "--jobs=3 --output-sync=target"
               ubuntu-version: '2404'
               ubuntu-codename: 'noble'

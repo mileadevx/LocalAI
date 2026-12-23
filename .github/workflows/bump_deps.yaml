@@ -90,7 +90,7 @@ jobs:
             variable: "VIBEVOICE_CPP_VERSION"
             branch: "master"
             file: "backend/go/vibevoice-cpp/Makefile"
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - uses: actions/checkout@v7
       - name: Bump dependencies 🔧
@@ -126,7 +126,7 @@ jobs:
     # constraint. bump_deps.sh handles git-sha-in-Makefile only — this job
     # rewrites both values atomically when a new vLLM stable tag ships.
     if: github.repository == 'mudler/LocalAI'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - uses: actions/checkout@v7
       - name: Bump vLLM cu130 wheel pin 🔧
@@ -162,7 +162,7 @@ jobs:
     # tracks vllm-project/vllm-metal and rewrites both atomically. Separate from
     # bump-vllm-wheel because darwin follows vllm-metal, not vllm/vllm latest.
     if: github.repository == 'mudler/LocalAI'
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     steps:
       - uses: actions/checkout@v7
       - name: Bump vllm-metal pin 🔧

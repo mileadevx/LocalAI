@@ -30,7 +30,7 @@ on:
 
 jobs:
   merge:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     # id-token: write is required for keyless cosign — the workflow
     # exchanges the GitHub OIDC token for a short-lived Fulcio cert that
     # signs each pushed manifest. Without this permission the runner
